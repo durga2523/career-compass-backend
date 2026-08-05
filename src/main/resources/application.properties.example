@@ -1,0 +1,23 @@
+spring.application.name=career-compass-backend
+
+spring.datasource.url=jdbc:mysql://localhost:3306/career_compass_ai
+spring.datasource.username=root
+spring.datasource.password=${DB_PASSWORD}
+
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+jwt.secret=${JWT_SECRET}
+
+# AI Properties
+spring.ai.google.genai.api-key=${GEMINI_API_KEY}
+spring.ai.google.genai.chat.options.model=gemini-flash-latest
+spring.ai.google.genai.chat.options.temperature=0.3
+
+spring.servlet.multipart.max-file-size=10MB
+spring.servlet.multipart.max-request-size=10MB
+
+file.upload-dir=uploads
